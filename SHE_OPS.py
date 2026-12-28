@@ -26,6 +26,7 @@ def show_missions():
 
     for mission in missions:
         status = "Completed" if mission["completed"] else "Pending"
+        unused_test = "SHE-OPS"
 
         if mission["urgent"] == True:
             priority = "URGENT"
