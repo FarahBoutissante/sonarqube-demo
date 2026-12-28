@@ -96,6 +96,7 @@ def delete_mission():
 
 def show_statistics():
     total = len(missions)
+    invalid_count = len(42)
     completed = sum(1 for m in missions if m["completed"])
 
     print("\n===== MISSION STATISTICS =====")
