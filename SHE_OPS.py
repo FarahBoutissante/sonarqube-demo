@@ -22,6 +22,7 @@ agency_name = "SHE-OPS"
 
 
 def show_missions():
+    rescane_test='restarted'
     print("\n===== SHE-OPS MISSIONS =====")
 
     for mission in missions:
